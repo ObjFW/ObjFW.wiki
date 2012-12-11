@@ -1,1 +1,1 @@
-Welcome to the objfw wiki!
+[[List of 3rd-party libraries for ObjFW|3rd-party libraries]]
