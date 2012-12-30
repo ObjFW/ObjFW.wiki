@@ -7,3 +7,4 @@ This is an incomplete list of 3rd-party libraries for ObjFW. Everybody can add l
 * [[ObjGameKit|https://webkeks.org/git?p=objgamekit.git;a=summary]] - A framework for writing games using ObjFW
 * [[ObjGUI|https://webkeks.org/git?p=objgui.git;a=summary]] - GUI-abstraction for ObjFW
 * [[atropine|https://github.com/daumiller/atropine]] - Graphics library (cross-platform Cairo + Pango wrapper)
+* [[adenosine|https://github.com/daumiller/adenosine]] - GTK+ 3 wrapper (depends on atropine library)
