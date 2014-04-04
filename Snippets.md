@@ -1,5 +1,4 @@
 ### Selectors
-
 Get OFString for selector:  
 `OFString *selectorName = @(sel_getName(@selector(foo));`
 
