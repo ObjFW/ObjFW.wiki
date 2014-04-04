@@ -1,9 +1,7 @@
-## Selectors
+### Selectors
 
-Get OFString instance from selector:
+Get OFString for selector:  
+`OFString *selectorName = @(sel_getName(@selector(foo));`
 
-`OFString* selectorName = @(sel_getName(@selector(foo));`
-
-Get Selector from OFString instance:
-
+Get selector for OFString:  
 `SEL selector = sel_registerName([@"foo" UTF8String]);`
