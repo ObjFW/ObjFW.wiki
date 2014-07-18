@@ -5,7 +5,6 @@ This is an incomplete list of 3rd-party libraries for ObjFW. Everybody can add l
 * [[ObjPgSQL|https://webkeks.org/git?p=objpgsql.git;a=summary]] - PostgreSQL-bindings for ObjFW using native collections
 * [[ObjIRC|https://webkeks.org/git?p=objirc.git;a=summary]] - An IRC library for ObjFW
 * [[ObjGameKit|https://webkeks.org/git?p=objgamekit.git;a=summary]] - A framework for writing games using ObjFW
-* [[ObjQt5|https://webkeks.org/git?p=objqt5.git;a=summary]] - Qt5 bindings for ObjFW
 * [[ObjGUI|https://webkeks.org/git?p=objgui.git;a=summary]] - GUI-abstraction for ObjFW
 * [[atropine|https://github.com/daumiller/atropine]] - Graphics library (cross-platform Cairo + Pango wrapper)
 * [[adenosine|https://github.com/daumiller/adenosine]] - GTK+ 3 wrapper (depends on atropine library)
