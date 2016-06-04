@@ -6,7 +6,7 @@ Objective-C is an enhanced dialect of the classic C programming language, which 
 
 This manual will instruct you on the basics of the Objective-C language, the underlying theory and design patterns common in its use, and how they apply to development with the ObjFW framework. It will also cover, in detail, the use of its classes in your application, with notes as to the common usage patterns. It will not teach you to program in C, as it assumes at least a basic familiarity with that language and its related tools.
 
-At no point will this document assume any familiarity with Apple's Cocoa and Foundation libraries, nor with their equivalents in GNUStep.
+At no point will this document assume any familiarity with Apple's Cocoa and Foundation libraries, nor with their equivalents in GNUStep. Such familiarity is not necessary to understand or use ObjFW or Objective-C, though it will not cause difficulties either.
 
 ## Section One: Objective-C
 
