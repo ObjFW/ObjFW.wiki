@@ -1,4 +1,4 @@
-# ObjFW Introduction
+## ObjFW Introduction
 
 ObjFW is an alternative class library for cross-platform application development in the
 Objective-C programming language. It supports a wide selection of platforms both small
@@ -19,12 +19,12 @@ as it assumes at least a basic familiarity with that language and its related to
 At no point will this document assume any familiarity with Apple's Cocoa and Foundation
 libraries, nor with their equivalents in GNUStep.
 
-# Section One: Objective-C
+## Section One: Objective-C
 
-# Section Two: ObjFW at a Glance
+## Section Two: ObjFW at a Glance
 
-# Section Three: Hello, world!
+## Section Three: Hello, world!
 
-# Section Four: ObjFW in Detail
+## Section Four: ObjFW in Detail
 
-# Section Five: Design Patterns with ObjFW
+## Section Five: Design Patterns with ObjFW
