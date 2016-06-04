@@ -10,6 +10,14 @@ At no point will this document assume any familiarity with Apple's Cocoa and Fou
 
 ## Section One: Objective-C
 
+Objective-C is a programming language invented in the 1980s as an attempt to meld the object-oriented programming (OOP) technologies of the Smalltalk programming language to the enduring and powerful C programming language, without sacrificing the power or flexibility of either. It begins with C, and welds new syntax atop it to enable message-passing OOP and a host of other features.
+
+Objective-C is supported by both the GCC and Clang compiler families, to different extents. Clang support is much more modern and full-featured, and ObjFW is fully able to take advantage of those features where available, including Automated Reference Counting (ARC) and blocks.
+
+The first thing to note about Objective-C is that it is C - that is, it inherits much of its syntax from C. You have to declare functions and variables before using them, the scalar and structured data types are all the same, etc. With that in mind, this section will concentrate on the features that distinguish Objective-C from C (and from other OOP languages).
+
+First and foremost, Objective-C enforces a style of OOP called "message passing". This is a paradigm under which the programmer does not "invoke methods" - they "send messages" instead. This is more than an academic distinction - exactly which method an object runs when it receives a message is determined only at runtime, and this is a fundamental feature of Objective-C's form of OOP.
+
 ## Section Two: ObjFW at a Glance
 
 ## Section Three: Hello, world!
