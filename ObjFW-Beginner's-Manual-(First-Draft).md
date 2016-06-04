@@ -18,6 +18,10 @@ The first thing to note about Objective-C is that it is C - that is, it inherits
 
 First and foremost, Objective-C enforces a style of OOP called "message passing". This is a paradigm under which the programmer does not "invoke methods" - they "send messages" instead. This is more than an academic distinction - exactly which method an object runs when it receives a message is determined only at runtime, and this is a fundamental feature of Objective-C's form of OOP.
 
+Second, Objective-C is a single-inheritance class-based OOP language. This means that every object is an instance of a class (and classes are themselves instances of classes), and that each class inherits from exactly one parent, or "super" class, in a tree of classes which reaches to the root object class, which is called "OFObject" in ObjFW.
+
+Objective-C's OOP syntax is a necessary compromise between the procedural nature of C, which it inherits, and the message-passing syntax of Smalltalk; some OOP languages use the same syntax for access to members of data structures as they do for calling methods, but in Objective-C, the syntax is distinct by design: message sends are enclosed in square brackets, with the identifier of the receiver first, followed by the "selector", a series of words interleaved with parameters in a format which may seem odd to those proficient in other languages, but has very real advantages.
+
 ## Section Two: ObjFW at a Glance
 
 ## Section Three: Hello, world!
