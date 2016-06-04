@@ -8,7 +8,7 @@ This manual will instruct you on the basics of the Objective-C language, the und
 
 At no point will this document assume any familiarity with Apple's Cocoa and Foundation libraries, nor with their equivalents in GNUStep. Such familiarity is not necessary to understand or use ObjFW or Objective-C, though it will not cause difficulties either.
 
-## Section One: Objective-C
+## Section One: Overview of Objective-C
 
 Objective-C is a programming language invented in the 1980s as an attempt to meld the object-oriented programming (OOP) technologies of the Smalltalk programming language to the enduring and powerful C programming language, without sacrificing the power or flexibility of either. It begins with C, and welds new syntax atop it to enable message-passing OOP and a host of other features.
 
@@ -21,6 +21,10 @@ First and foremost, Objective-C enforces a style of OOP called "message passing"
 Second, Objective-C is a single-inheritance class-based OOP language. This means that every object is an instance of a class (and classes are themselves instances of classes), and that each class inherits from exactly one parent, or "super" class, in a tree of classes which reaches to the root object class, which is called "OFObject" in ObjFW.
 
 Objective-C's OOP syntax is a necessary compromise between the procedural nature of C, which it inherits, and the message-passing syntax of Smalltalk; some OOP languages use the same syntax for access to members of data structures as they do for calling methods, but in Objective-C, the syntax is distinct by design: message sends are enclosed in square brackets, with the identifier of the receiver first, followed by the "selector", a series of words interleaved with parameters in a format which may seem odd to those proficient in other languages, but has very real advantages.
+
+Being a class-based OOP language, Objective-C provides a syntax for creating your own classes. Class definitions are split between an interface, which informs the compiler about the messages a class is prepared to respond to and the properties it makes available, and an implementation, which actually contains the bodies of the methods the class implements. Classes can be extended by subclassing, that is, making a new class that derives from an existing class, or by actually extending an existing class with a category - this includes the ability to extend base system classes in your own application and use those extensions as if they were a part of the system.
+
+Classes can also declare that they implement protocols; a protocol is, essentially, the same as an interface definition, but it is not tied to a specific class. Protocols have their own inheritance tree, as well. When a class declares that it implements a protocol, it tells the compiler to make sure that the class actually implements the properties and methods required by the protocol.
 
 ## Section Two: ObjFW at a Glance
 
