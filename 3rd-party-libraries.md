@@ -9,3 +9,5 @@ This is an incomplete list of 3rd-party libraries for ObjFW. Everybody can add l
 * [[atropine|https://github.com/daumiller/atropine]] - Graphics library (cross-platform Cairo + Pango wrapper)
 * [[adenosine|https://github.com/daumiller/adenosine]] - GTK+ 3 wrapper (depends on atropine library)
 * [[GTKKit|https://github.com/KyleCardoza/GTKKit]] - A Multithreaded MVC GUI API for ObjFW (based on GTK 3)
+* [[PLDatabase|https://github.com/GunGraveKoga/pldatabase]] - SQL database access library adopted to ObjFW
+* [[FFIClosure|https://github.com/GunGraveKoga/FFIClosure]] - ObjC wrapper for libffi trampolines
