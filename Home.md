@@ -1,1 +1,1 @@
-This wiki has been migrated to https://objfw.nil.im
+This wiki has been migrated to https://objfw.nil.im/wiki
