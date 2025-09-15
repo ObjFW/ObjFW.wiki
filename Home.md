@@ -1,1 +1,1 @@
-This wiki has been migrated to https://git.nil.im/ObjFW/ObjFW/wiki/
+This wiki has been migrated to https://git.nil.im/ObjFW/ObjFW/wiki
