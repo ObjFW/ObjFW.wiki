@@ -1,1 +1,1 @@
-This page has been migrated to https://objfw.nil.im/wiki?name=Third-party+Libraries
+This page has been migrated to https://git.nil.im/ObjFW/ObjFW/wiki/Third-party+Libraries.-
